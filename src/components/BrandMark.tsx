@@ -1,5 +1,5 @@
-import { IonIcon } from "@ionic/react";
-import { leafOutline } from "ionicons/icons";
+import { IonIcon } from '@ionic/react';
+import { leafOutline } from 'ionicons/icons';
 
 function BrandMark() {
   return (

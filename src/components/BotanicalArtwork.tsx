@@ -1,11 +1,6 @@
 function BotanicalArtwork() {
   return (
-    <svg
-      className="botanical-art"
-      viewBox="0 0 360 180"
-      role="presentation"
-      aria-hidden="true"
-    >
+    <svg className="botanical-art" viewBox="0 0 360 180" role="presentation" aria-hidden="true">
       <g fill="none" stroke="#a9cda3" strokeLinecap="round" strokeWidth="7">
         <path d="M56 180c4-48 12-84 30-119m-8 71c-17-12-29-24-36-42m55 8c14-12 22-26 27-44m-58 66c17-2 30-8 41-18" />
         <path d="M298 180c-3-41-12-70-29-100m10 57c16-8 28-19 38-34m-54 15c-12-11-18-24-22-39m44 65c-15-1-26-6-37-15" />
